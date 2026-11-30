@@ -1,4 +1,4 @@
-# C Programming Lab Assignments — Semester 1
+# C Programming Lab Assignments Semester 1
 
 A complete collection of C programming lab assignments completed as part of the **Semester 1 B.Tech Computer Science & Engineering (CSE)** curriculum at **South Asian University (SAU)**.
 
